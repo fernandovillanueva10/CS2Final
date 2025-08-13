@@ -16,7 +16,7 @@ class Logic(QMainWindow, Ui_MainWindow):
     #Gets the user to enter their ID #
     def submit_vote(self) -> None:
         """
-        Method to handle vote submissions.
+        Method to handle vote submissions
         Validates user input, checks for duplicate votes,
         and appends valid vote data to a CSV file. Lastly,
         it displays appropriate status messages based on user interaction.
